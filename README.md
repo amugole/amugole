@@ -1,103 +1,41 @@
-# Hi, I'm Amruta Gole 👋
+# Hi, I'm Amruta Gole
 
-### Artificial Intelligence & Data Science Engineer | AI/ML Enthusiast | Full Stack Developer
+**AI & Data Science Engineer | Python Developer | Machine Learning & Full-Stack Development**
 
-I am a **BE Artificial Intelligence & Data Science graduate** passionate about building intelligent and impactful technology solutions. I enjoy working at the intersection of **Artificial Intelligence, Natural Language Processing, Machine Learning, and Web Development** to create applications that solve real-world problems.
+I am an Artificial Intelligence and Data Science graduate interested in building practical software with Python, machine learning, NLP, and web technologies. I use my projects to strengthen my engineering fundamentals and turn ideas into working applications.
 
-Currently exploring advanced AI concepts, improving my development skills, and building projects that combine technology with social impact.
+## Featured projects
 
----
+### [Lexify — AI-powered reading aid](https://github.com/amugole/Lexify-AI-powered-reading-aid-for-dyslexic-users)
+An assistive reading project focused on simplifying complex text for easier reading. The project includes NLP-oriented text processing and a web application. See the repository for implementation details and setup status.
 
-## 🚀 Featured Projects
+### [Plant Disease Detector](https://github.com/amugole/Plant-Disease-Detector-)
+A Streamlit application that uses a TensorFlow/Keras image-classification model to classify potato and tomato leaf images. The repository currently needs the trained model file to run the inference application.
 
-### 🧠 Lexify — AI-Powered Reading Aid for Dyslexic Users
+### [Harmony Hub](https://github.com/amugole/Harmony-Hub)
+A web-based wellness resource project with an interactive scripted chatbot. The repository documents its current implementation; it is not presented as a clinical or diagnostic tool.
 
-An AI-based assistive technology platform that simplifies complex text and converts it into easier-to-understand content.
+### [Spark Women](https://github.com/amugole/Spark-women)
+An Android safety application project. The repository currently needs the complete Android app module restored before it can be built.
 
-**Tech Stack:**
-Python • NLP • BERT • Transformers • Flask • ReactJS • Text-to-Speech
+## Technical skills
 
-**Highlights:**
+- **Languages:** Python, Java, JavaScript, SQL
+- **Development:** Flask, React, HTML, CSS, REST API fundamentals
+- **AI / Data:** Machine learning, NLP, TensorFlow/Keras, data preprocessing
+- **Tools:** Git, GitHub, VS Code, Jupyter Notebook, Google Colab
 
-* Text simplification using NLP techniques
-* Complex word identification
-* Read-aloud functionality using TTS
-* Designed to improve accessibility for dyslexic readers
+I keep this list focused on technologies I have used in coursework and projects, and continue to strengthen my practical understanding through implementation.
 
----
+## Currently learning
 
-### 🌿 Harmony Hub — AI-Powered Mental Wellness Platform
+- Stronger Python programming and problem solving
+- Software engineering practices, testing, and debugging
+- Machine learning workflows and model evaluation
+- Building and documenting reliable APIs and applications
 
-A mental health support platform designed to provide accessible emotional assistance through conversational AI and wellness resources.
+## Connect
 
-**Tech Stack:**
-Python • Flask • HTML • CSS • JavaScript • NLP
+- [LinkedIn](https://www.linkedin.com/in/amruta-gole-2b0aa6257)
+- [GitHub](https://github.com/amugole)
 
-**Highlights:**
-
-* Interactive chatbot support
-* Mental wellness resources
-* User-friendly digital support environment
-
----
-
-### 🌱 Pomato Trac — Plant Disease Detection System
-
-A machine learning-based solution for identifying plant diseases and assisting farmers with early detection.
-
-**Tech Stack:**
-Python • Machine Learning • Computer Vision
-
----
-
-### 🛡️ Spark Women — Women Safety Application
-
-A safety-focused application designed to provide emergency assistance features and awareness resources.
-
----
-
-## 🛠️ Technical Skills
-
-### Programming Languages
-
-Python • Java • SQL • JavaScript
-
-### AI / Machine Learning
-
-Machine Learning • Deep Learning • NLP • Transformers • BERT • Data Analysis
-
-### Web Development
-
-ReactJS • Flask • HTML • CSS • JavaScript • REST APIs
-
-### Tools & Platforms
-
-Git • GitHub • VS Code • Jupyter Notebook • Google Colab
-
----
-
-## 📚 Currently Learning
-
-* Generative AI & Large Language Models
-* Retrieval Augmented Generation (RAG)
-* Advanced Machine Learning Techniques
-* Full Stack Development
-
----
-
-## 📊 GitHub Stats
-
-![Amruta's GitHub Stats](https://github-readme-stats.vercel.app/api?username=amugole\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amugole\&layout=compact\&theme=tokyonight)
-
----
-
-## 🤝 Let's Connect
-
-* 💼 LinkedIn: https://www.linkedin.com/in/amruta-gole-2b0aa6257
-* 💻 GitHub: https://github.com/amugole
-
----
-
-⭐ I believe technology should not only be innovative but also meaningful. I enjoy creating AI-driven solutions that make everyday experiences more accessible and impactful.
